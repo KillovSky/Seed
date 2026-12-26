@@ -1,0 +1,8 @@
+{
+  "botName": "Íris",
+  "prefixes": ["!"],
+  "owners": ["5511999999999"],
+  "pairingPhone": "",
+  "selfCommands": false,
+  "maxMediaMB": 16
+}
